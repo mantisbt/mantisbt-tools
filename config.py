@@ -1,4 +1,3 @@
-#!/usr/bin/env python3 -u
 """
 Configuration for various MantisBT utility scripts
 """

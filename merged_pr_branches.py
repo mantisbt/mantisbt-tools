@@ -1,4 +1,4 @@
-#!/usr/bin/env python -u
+#!/usr/bin/env python3 -u
 """
 Retrieve a list of branches that can safely be deleted.
 

@@ -1,4 +1,4 @@
-#!/usr/bin/env python -u
+#!/usr/bin/env python3 -u
 """
 Clones or updates local copies of all the specified organization's repos
 

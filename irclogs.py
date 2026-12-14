@@ -1,4 +1,4 @@
-#!/usr/bin/env python3 -u
+#!/usr/bin/env -S python3 -u
 
 # Processes the Supybot ChannelLogger's log directory and generates
 # html pages for the IRC logs
